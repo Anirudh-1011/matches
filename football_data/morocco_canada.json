@@ -1,0 +1,313 @@
+[
+  {
+    "minute": 3,
+    "second": 29,
+    "event_type": "goal",
+    "team": "Morocco",
+    "player": "Hakim Ziyech"
+  },
+  {
+    "minute": 6,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Jonathan Osorio"
+  },
+  {
+    "minute": 6,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "David Junior Hoilett"
+  },
+  {
+    "minute": 9,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Cyle Larin"
+  },
+  {
+    "minute": 19,
+    "second": 27,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 22,
+    "second": 36,
+    "event_type": "goal",
+    "team": "Morocco",
+    "player": "Youssef En-Nesyri"
+  },
+  {
+    "minute": 25,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Jonathan Osorio"
+  },
+  {
+    "minute": 27,
+    "second": 52,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Cyle Larin"
+  },
+  {
+    "minute": 28,
+    "second": 23,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Mark Anthony Kaye"
+  },
+  {
+    "minute": 29,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 32,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 38,
+    "second": 7,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Steven de Sousa Vitoria"
+  },
+  {
+    "minute": 42,
+    "second": 10,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Alistair Johnston"
+  },
+  {
+    "minute": 42,
+    "second": 49,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Youssef En-Nesyri"
+  },
+  {
+    "minute": 46,
+    "second": 25,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Sam Adekugbe"
+  },
+  {
+    "minute": 49,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Steven de Sousa Vitoria"
+  },
+  {
+    "minute": 45,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Tajon Buchanan"
+  },
+  {
+    "minute": 46,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Azzedine Ounahi"
+  },
+  {
+    "minute": 50,
+    "second": 32,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 53,
+    "second": 8,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Alistair Johnston"
+  },
+  {
+    "minute": 54,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Hakim Ziyech"
+  },
+  {
+    "minute": 55,
+    "second": 7,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 59,
+    "second": 47,
+    "event_type": "substitution",
+    "team": "Canada",
+    "player_out": "Cyle Larin",
+    "player_in": "Jonathan David"
+  },
+  {
+    "minute": 59,
+    "second": 51,
+    "event_type": "substitution",
+    "team": "Canada",
+    "player_out": "Mark Anthony Kaye",
+    "player_in": "Atiba Hutchinson"
+  },
+  {
+    "minute": 60,
+    "second": 12,
+    "event_type": "substitution",
+    "team": "Canada",
+    "player_out": "Sam Adekugbe",
+    "player_in": "Ismael Kon\u00e9"
+  },
+  {
+    "minute": 64,
+    "second": 10,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Sofiane Boufal",
+    "player_in": "Zakaria Aboukhlal"
+  },
+  {
+    "minute": 64,
+    "second": 28,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Abdelhamid Sabiri",
+    "player_in": "Selim Amallah"
+  },
+  {
+    "minute": 65,
+    "second": 4,
+    "event_type": "substitution",
+    "team": "Canada",
+    "player_out": "Jonathan Osorio",
+    "player_in": "Richie Laryea"
+  },
+  {
+    "minute": 69,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofyan Amrabat"
+  },
+  {
+    "minute": 75,
+    "second": 24,
+    "event_type": "substitution",
+    "team": "Canada",
+    "player_out": "David Junior Hoilett",
+    "player_in": "David Wallace Wotherspoon"
+  },
+  {
+    "minute": 75,
+    "second": 36,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Hakim Ziyech",
+    "player_in": "Abderrazak Hamdallah"
+  },
+  {
+    "minute": 75,
+    "second": 48,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Azzedine Ounahi",
+    "player_in": "Jawad El Yamiq"
+  },
+  {
+    "minute": 77,
+    "second": 6,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofyan Amrabat"
+  },
+  {
+    "minute": 79,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Steven de Sousa Vitoria"
+  },
+  {
+    "minute": 83,
+    "second": 11,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Tajon Buchanan"
+  },
+  {
+    "minute": 83,
+    "second": 49,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Steven de Sousa Vitoria"
+  },
+  {
+    "minute": 84,
+    "second": 55,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Achraf Hakimi Mouh",
+    "player_in": "Yahya Jabrane"
+  },
+  {
+    "minute": 86,
+    "second": 32,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Zakaria Aboukhlal"
+  },
+  {
+    "minute": 87,
+    "second": 14,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofyan Amrabat"
+  },
+  {
+    "minute": 87,
+    "second": 53,
+    "event_type": "foul",
+    "team": "Canada",
+    "player": "Tajon Buchanan"
+  },
+  {
+    "minute": 88,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Abderrazak Hamdallah"
+  },
+  {
+    "minute": 88,
+    "second": 44,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Abderrazak Hamdallah"
+  },
+  {
+    "minute": 89,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Abderrazak Hamdallah"
+  }
+]

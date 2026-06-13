@@ -1,0 +1,228 @@
+[
+  {
+    "minute": 0,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Ethan Ampadu"
+  },
+  {
+    "minute": 7,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  },
+  {
+    "minute": 16,
+    "second": 56,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Milad Mohammadi"
+  },
+  {
+    "minute": 20,
+    "second": 56,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ali Gholizadeh"
+  },
+  {
+    "minute": 21,
+    "second": 36,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Ethan Ampadu"
+  },
+  {
+    "minute": 25,
+    "second": 53,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ali Gholizadeh"
+  },
+  {
+    "minute": 30,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Saeid Ezatolahi Afagh"
+  },
+  {
+    "minute": 33,
+    "second": 51,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Kieffer Roberto Francisco Moore"
+  },
+  {
+    "minute": 37,
+    "second": 27,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Neco Williams"
+  },
+  {
+    "minute": 39,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  },
+  {
+    "minute": 47,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Joe Rodon"
+  },
+  {
+    "minute": 53,
+    "second": 5,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Morteza Pouraliganji"
+  },
+  {
+    "minute": 56,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Milad Mohammadi"
+  },
+  {
+    "minute": 56,
+    "second": 53,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Connor Roberts",
+    "player_in": "Brennan Johnson"
+  },
+  {
+    "minute": 56,
+    "second": 54,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Harry Wilson",
+    "player_in": "Daniel James"
+  },
+  {
+    "minute": 65,
+    "second": 50,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Seyed Majid Hosseini"
+  },
+  {
+    "minute": 67,
+    "second": 18,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Sardar Azmoun",
+    "player_in": "Karim Ansarifard"
+  },
+  {
+    "minute": 75,
+    "second": 43,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Ali Gholizadeh",
+    "player_in": "Alireza Jahanbakhsh"
+  },
+  {
+    "minute": 75,
+    "second": 48,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Ehsan Hajsafi",
+    "player_in": "Mehdi Torabi"
+  },
+  {
+    "minute": 76,
+    "second": 52,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Ethan Ampadu",
+    "player_in": "Joe Allen"
+  },
+  {
+    "minute": 77,
+    "second": 24,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Ahmad Nourollahi",
+    "player_in": "Roozbeh Cheshmi"
+  },
+  {
+    "minute": 77,
+    "second": 52,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Neco Williams"
+  },
+  {
+    "minute": 82,
+    "second": 11,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Saeid Ezatolahi Afagh",
+    "player_in": "Ali Karimi"
+  },
+  {
+    "minute": 83,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Wayne Hennessey"
+  },
+  {
+    "minute": 86,
+    "second": 48,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Aaron Ramsey",
+    "player_in": "Daniel Ward"
+  },
+  {
+    "minute": 90,
+    "second": 25,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Seyed Majid Hosseini"
+  },
+  {
+    "minute": 92,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ali Karimi"
+  },
+  {
+    "minute": 94,
+    "second": 0,
+    "event_type": "Yellow Card",
+    "team": "Iran",
+    "player": "Ramin Rezaeian"
+  },
+  {
+    "minute": 94,
+    "second": 20,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Alireza Jahanbakhsh"
+  },
+  {
+    "minute": 97,
+    "second": 56,
+    "event_type": "goal",
+    "team": "Iran",
+    "player": "Roozbeh Cheshmi"
+  },
+  {
+    "minute": 100,
+    "second": 37,
+    "event_type": "goal",
+    "team": "Iran",
+    "player": "Ramin Rezaeian"
+  }
+]

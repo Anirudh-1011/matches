@@ -1,0 +1,102 @@
+[
+  {
+    "id": "denmark_tunisia",
+    "name": "Denmark vs Tunisia",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "japan_spain",
+    "name": "Japan vs Spain",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "england_wales",
+    "name": "England vs Wales",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "unitedstates_wales",
+    "name": "United States vs Wales",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "switzerland_cameroon",
+    "name": "Switzerland vs Cameroon",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "senegal_netherlands",
+    "name": "Senegal vs Netherlands",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "saudiarabia_poland",
+    "name": "Saudi Arabia vs Poland",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "qatar_netherlands",
+    "name": "Qatar vs Netherlands",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "morocco_croatia",
+    "name": "Morocco vs Croatia",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "morocco_canada",
+    "name": "Morocco vs Canada",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "iran_wales",
+    "name": "Iran vs Wales",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "iran_unitedstates",
+    "name": "Iran vs United States",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "iran_england",
+    "name": "Iran vs England",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "ghana_portugal",
+    "name": "Ghana vs Portugal",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "germany_japan",
+    "name": "Germany vs Japan",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "france_tunisia",
+    "name": "France vs Tunisia",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "france_denmark",
+    "name": "France vs Denmark",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "ecuador_netherlands",
+    "name": "Ecuador vs Netherlands",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "belgium_croatia",
+    "name": "Belgium vs Croatia",
+    "competition": "FIFA World Cup 2022"
+  },
+  {
+    "id": "argentina_france",
+    "name": "Argentina vs France",
+    "competition": "FIFA World Cup 2022"
+  }
+]

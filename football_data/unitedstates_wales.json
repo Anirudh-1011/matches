@@ -1,0 +1,277 @@
+[
+  {
+    "minute": 1,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Joe Rodon"
+  },
+  {
+    "minute": 6,
+    "second": 25,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Weston McKennie"
+  },
+  {
+    "minute": 10,
+    "second": 28,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Sergino Dest"
+  },
+  {
+    "minute": 12,
+    "second": 3,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Weston McKennie"
+  },
+  {
+    "minute": 15,
+    "second": 3,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Joshua Sargent"
+  },
+  {
+    "minute": 24,
+    "second": 14,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Tyler Adams"
+  },
+  {
+    "minute": 30,
+    "second": 29,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Tyler Adams"
+  },
+  {
+    "minute": 32,
+    "second": 37,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  },
+  {
+    "minute": 35,
+    "second": 12,
+    "event_type": "goal",
+    "team": "United States",
+    "player": "Timothy Weah"
+  },
+  {
+    "minute": 39,
+    "second": 5,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Gareth Frank Bale"
+  },
+  {
+    "minute": 40,
+    "second": 22,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Antonee Robinson"
+  },
+  {
+    "minute": 41,
+    "second": 1,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Weston McKennie"
+  },
+  {
+    "minute": 43,
+    "second": 14,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Yunus Dimoara Musah"
+  },
+  {
+    "minute": 46,
+    "second": 53,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Daniel James",
+    "player_in": "Kieffer Roberto Francisco Moore"
+  },
+  {
+    "minute": 47,
+    "second": 34,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Tyler Adams"
+  },
+  {
+    "minute": 49,
+    "second": 19,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Gareth Frank Bale"
+  },
+  {
+    "minute": 50,
+    "second": 15,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Tim Ream"
+  },
+  {
+    "minute": 57,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Ethan Ampadu"
+  },
+  {
+    "minute": 59,
+    "second": 35,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Weston McKennie"
+  },
+  {
+    "minute": 62,
+    "second": 48,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Yunus Dimoara Musah"
+  },
+  {
+    "minute": 65,
+    "second": 12,
+    "event_type": "substitution",
+    "team": "United States",
+    "player_out": "Weston McKennie",
+    "player_in": "Brenden Aaronson"
+  },
+  {
+    "minute": 73,
+    "second": 29,
+    "event_type": "substitution",
+    "team": "United States",
+    "player_out": "Joshua Sargent",
+    "player_in": "Haji Wright"
+  },
+  {
+    "minute": 74,
+    "second": 15,
+    "event_type": "substitution",
+    "team": "United States",
+    "player_out": "Sergino Dest",
+    "player_in": "DeAndre Yedlin"
+  },
+  {
+    "minute": 74,
+    "second": 15,
+    "event_type": "substitution",
+    "team": "United States",
+    "player_out": "Yunus Dimoara Musah",
+    "player_in": "Kellyn Kai Perry-Acosta"
+  },
+  {
+    "minute": 78,
+    "second": 19,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Neco Williams",
+    "player_in": "Brennan Johnson"
+  },
+  {
+    "minute": 79,
+    "second": 50,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Walker Zimmerman"
+  },
+  {
+    "minute": 81,
+    "second": 33,
+    "event_type": "goal",
+    "team": "Wales",
+    "player": "Gareth Frank Bale"
+  },
+  {
+    "minute": 83,
+    "second": 9,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Brenden Aaronson"
+  },
+  {
+    "minute": 84,
+    "second": 36,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Kieffer Roberto Francisco Moore"
+  },
+  {
+    "minute": 86,
+    "second": 31,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Antonee Robinson"
+  },
+  {
+    "minute": 87,
+    "second": 33,
+    "event_type": "substitution",
+    "team": "United States",
+    "player_out": "Timothy Weah",
+    "player_in": "Jordan Morris"
+  },
+  {
+    "minute": 87,
+    "second": 56,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Kieffer Roberto Francisco Moore"
+  },
+  {
+    "minute": 88,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Harry Wilson"
+  },
+  {
+    "minute": 92,
+    "second": 35,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Harry Wilson",
+    "player_in": "Sorba Thomas"
+  },
+  {
+    "minute": 94,
+    "second": 42,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Ethan Ampadu",
+    "player_in": "Joseff Morrell"
+  },
+  {
+    "minute": 94,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Joseff Morrell"
+  },
+  {
+    "minute": 99,
+    "second": 52,
+    "event_type": "foul",
+    "team": "United States",
+    "player": "Kellyn Kai Perry-Acosta"
+  }
+]

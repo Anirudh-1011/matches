@@ -1,0 +1,283 @@
+[
+  {
+    "minute": 4,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Daley Blind"
+  },
+  {
+    "minute": 6,
+    "second": 5,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Matthijs de Ligt"
+  },
+  {
+    "minute": 14,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Vincent Janssen"
+  },
+  {
+    "minute": 17,
+    "second": 22,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Daley Blind"
+  },
+  {
+    "minute": 18,
+    "second": 53,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Nathan Ak\u00e9"
+  },
+  {
+    "minute": 20,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Isma\u00efla Sarr"
+  },
+  {
+    "minute": 24,
+    "second": 6,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Matthijs de Ligt"
+  },
+  {
+    "minute": 27,
+    "second": 19,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Virgil van Dijk"
+  },
+  {
+    "minute": 30,
+    "second": 29,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Pape Abou Ciss\u00e9"
+  },
+  {
+    "minute": 33,
+    "second": 50,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Abdou Diallo"
+  },
+  {
+    "minute": 36,
+    "second": 37,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Nathan Ak\u00e9"
+  },
+  {
+    "minute": 38,
+    "second": 18,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Matthijs de Ligt"
+  },
+  {
+    "minute": 40,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Matthijs de Ligt"
+  },
+  {
+    "minute": 47,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Nampalys Mendy"
+  },
+  {
+    "minute": 45,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Cheikhou Kouyat\u00e9"
+  },
+  {
+    "minute": 47,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Youssouf Sabaly"
+  },
+  {
+    "minute": 51,
+    "second": 7,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Kalidou Koulibaly"
+  },
+  {
+    "minute": 51,
+    "second": 58,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Abdou Diallo"
+  },
+  {
+    "minute": 53,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Frenkie de Jong"
+  },
+  {
+    "minute": 55,
+    "second": 48,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Matthijs de Ligt"
+  },
+  {
+    "minute": 61,
+    "second": 23,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Vincent Janssen",
+    "player_in": "Memphis Depay"
+  },
+  {
+    "minute": 61,
+    "second": 25,
+    "event_type": "substitution",
+    "team": "Senegal",
+    "player_out": "Abdou Diallo",
+    "player_in": "Ismail Jakobs"
+  },
+  {
+    "minute": 64,
+    "second": 2,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Cody Math\u00e8s Gakpo"
+  },
+  {
+    "minute": 66,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 68,
+    "second": 11,
+    "event_type": "substitution",
+    "team": "Senegal",
+    "player_out": "Boulaye Dia",
+    "player_in": "Cheikh Ahmadou Bamba Mbacke Dieng"
+  },
+  {
+    "minute": 73,
+    "second": 11,
+    "event_type": "substitution",
+    "team": "Senegal",
+    "player_out": "Cheikhou Kouyat\u00e9",
+    "player_in": "Pape Gueye"
+  },
+  {
+    "minute": 73,
+    "second": 12,
+    "event_type": "substitution",
+    "team": "Senegal",
+    "player_out": "Kr\u00e9pin Diatta",
+    "player_in": "Nicolas Jackson"
+  },
+  {
+    "minute": 76,
+    "second": 32,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 77,
+    "second": 22,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Nicolas Jackson"
+  },
+  {
+    "minute": 77,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Youssouf Sabaly"
+  },
+  {
+    "minute": 78,
+    "second": 5,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Steven Bergwijn",
+    "player_in": "Davy Klaassen"
+  },
+  {
+    "minute": 78,
+    "second": 14,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Steven Berghuis",
+    "player_in": "Teun Koopmeiners"
+  },
+  {
+    "minute": 83,
+    "second": 50,
+    "event_type": "goal",
+    "team": "Netherlands",
+    "player": "Cody Math\u00e8s Gakpo"
+  },
+  {
+    "minute": 89,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Cheikh Ahmadou Bamba Mbacke Dieng"
+  },
+  {
+    "minute": 93,
+    "second": 35,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Cody Math\u00e8s Gakpo",
+    "player_in": "Marten de Roon"
+  },
+  {
+    "minute": 93,
+    "second": 48,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Nampalys Mendy"
+  },
+  {
+    "minute": 95,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Senegal",
+    "player": "Idrissa Gana Gueye"
+  },
+  {
+    "minute": 97,
+    "second": 32,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 98,
+    "second": 18,
+    "event_type": "goal",
+    "team": "Netherlands",
+    "player": "Davy Klaassen"
+  }
+]

@@ -1,0 +1,275 @@
+[
+  {
+    "minute": 5,
+    "second": 3,
+    "event_type": "goal",
+    "team": "Netherlands",
+    "player": "Cody Math\u00e8s Gakpo"
+  },
+  {
+    "minute": 6,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 9,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 12,
+    "second": 10,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Steven Bergwijn"
+  },
+  {
+    "minute": 13,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Michael Steveen Estrada Mart\u00ednez"
+  },
+  {
+    "minute": 19,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 20,
+    "second": 0,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 21,
+    "second": 11,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Teun Koopmeiners"
+  },
+  {
+    "minute": 21,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 25,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 28,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Pervis Josu\u00e9 Estupi\u00f1\u00e1n Tenorio"
+  },
+  {
+    "minute": 30,
+    "second": 54,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Mois\u00e9s Isaac Caicedo Corozo"
+  },
+  {
+    "minute": 36,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Mois\u00e9s Isaac Caicedo Corozo"
+  },
+  {
+    "minute": 38,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Piero Mart\u00edn Hincapi\u00e9 Reyna"
+  },
+  {
+    "minute": 42,
+    "second": 59,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Frenkie de Jong"
+  },
+  {
+    "minute": 45,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Piero Mart\u00edn Hincapi\u00e9 Reyna"
+  },
+  {
+    "minute": 46,
+    "second": 1,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Steven Bergwijn",
+    "player_in": "Memphis Depay"
+  },
+  {
+    "minute": 46,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Teun Koopmeiners"
+  },
+  {
+    "minute": 48,
+    "second": 44,
+    "event_type": "goal",
+    "team": "Ecuador",
+    "player": "Enner Remberto Valencia Lastra"
+  },
+  {
+    "minute": 53,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Michael Steveen Estrada Mart\u00ednez"
+  },
+  {
+    "minute": 56,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Jhegson Sebasti\u00e1n M\u00e9ndez Carabal\u00ed"
+  },
+  {
+    "minute": 56,
+    "second": 20,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Piero Mart\u00edn Hincapi\u00e9 Reyna"
+  },
+  {
+    "minute": 60,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 66,
+    "second": 20,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Michael Steveen Estrada Mart\u00ednez"
+  },
+  {
+    "minute": 68,
+    "second": 56,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Davy Klaassen",
+    "player_in": "Steven Berghuis"
+  },
+  {
+    "minute": 70,
+    "second": 18,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Cody Math\u00e8s Gakpo"
+  },
+  {
+    "minute": 73,
+    "second": 23,
+    "event_type": "substitution",
+    "team": "Ecuador",
+    "player_out": "Michael Steveen Estrada Mart\u00ednez",
+    "player_in": "Jeremy Leonel Sarmiento Morante"
+  },
+  {
+    "minute": 74,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Enner Remberto Valencia Lastra"
+  },
+  {
+    "minute": 74,
+    "second": 23,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Steven Berghuis"
+  },
+  {
+    "minute": 76,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 78,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 78,
+    "second": 56,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Cody Math\u00e8s Gakpo",
+    "player_in": "Wout Weghorst"
+  },
+  {
+    "minute": 79,
+    "second": 2,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Teun Koopmeiners",
+    "player_in": "Marten de Roon"
+  },
+  {
+    "minute": 84,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Pervis Josu\u00e9 Estupi\u00f1\u00e1n Tenorio"
+  },
+  {
+    "minute": 85,
+    "second": 0,
+    "event_type": "foul",
+    "team": "Ecuador",
+    "player": "Mois\u00e9s Isaac Caicedo Corozo"
+  },
+  {
+    "minute": 89,
+    "second": 2,
+    "event_type": "substitution",
+    "team": "Ecuador",
+    "player_out": "Enner Remberto Valencia Lastra",
+    "player_in": "Kevin Jos\u00e9 Rodr\u00edguez Cortez"
+  },
+  {
+    "minute": 89,
+    "second": 9,
+    "event_type": "substitution",
+    "team": "Ecuador",
+    "player_out": "Gonzalo Jordy Plata Jim\u00e9nez",
+    "player_in": "Romario Andr\u00e9s Ibarra Mina"
+  }
+]

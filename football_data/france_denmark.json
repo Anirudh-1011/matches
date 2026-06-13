@@ -1,0 +1,192 @@
+[
+  {
+    "minute": 2,
+    "second": 35,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Aur\u00e9lien Djani Tchouam\u00e9ni"
+  },
+  {
+    "minute": 11,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Joachim Andersen"
+  },
+  {
+    "minute": 12,
+    "second": 51,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Ousmane Demb\u00e9l\u00e9"
+  },
+  {
+    "minute": 19,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Andreas Christensen"
+  },
+  {
+    "minute": 21,
+    "second": 25,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Adrien Rabiot"
+  },
+  {
+    "minute": 22,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Andreas Evald Cornelius"
+  },
+  {
+    "minute": 34,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Andreas Evald Cornelius"
+  },
+  {
+    "minute": 40,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Andreas Evald Cornelius"
+  },
+  {
+    "minute": 42,
+    "second": 6,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Jules Kound\u00e9"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Andreas Evald Cornelius",
+    "player_in": "Martin Braithwaite Christensen"
+  },
+  {
+    "minute": 45,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Jesper Lindstr\u00f8m"
+  },
+  {
+    "minute": 46,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Christian Dannemann Eriksen"
+  },
+  {
+    "minute": 55,
+    "second": 53,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Joachim Andersen"
+  },
+  {
+    "minute": 57,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Rasmus Nissen Kristensen"
+  },
+  {
+    "minute": 60,
+    "second": 25,
+    "event_type": "goal",
+    "team": "France",
+    "player": "Kylian Mbapp\u00e9 Lottin"
+  },
+  {
+    "minute": 61,
+    "second": 59,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Olivier Giroud",
+    "player_in": "Marcus Thuram"
+  },
+  {
+    "minute": 67,
+    "second": 15,
+    "event_type": "goal",
+    "team": "Denmark",
+    "player": "Andreas Christensen"
+  },
+  {
+    "minute": 72,
+    "second": 57,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Mikkel Damsgaard",
+    "player_in": "Kasper Dolberg"
+  },
+  {
+    "minute": 73,
+    "second": 51,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Rapha\u00ebl Varane",
+    "player_in": "Ibrahima Konat\u00e9"
+  },
+  {
+    "minute": 74,
+    "second": 10,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Ousmane Demb\u00e9l\u00e9",
+    "player_in": "Kingsley Coman"
+  },
+  {
+    "minute": 84,
+    "second": 16,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Jesper Lindstr\u00f8m",
+    "player_in": "Christian N\u00f8rgaard"
+  },
+  {
+    "minute": 85,
+    "second": 9,
+    "event_type": "goal",
+    "team": "France",
+    "player": "Kylian Mbapp\u00e9 Lottin"
+  },
+  {
+    "minute": 88,
+    "second": 36,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Rasmus Nissen Kristensen"
+  },
+  {
+    "minute": 91,
+    "second": 37,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Rasmus Nissen Kristensen",
+    "player_in": "Alexander Hartmann Bah"
+  },
+  {
+    "minute": 92,
+    "second": 13,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Antoine Griezmann",
+    "player_in": "Youssouf Fofana"
+  },
+  {
+    "minute": 95,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Alexander Hartmann Bah"
+  }
+]

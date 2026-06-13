@@ -1,0 +1,213 @@
+[
+  {
+    "minute": 6,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Axel Witsel"
+  },
+  {
+    "minute": 8,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Jo\u0161ko Gvardiol"
+  },
+  {
+    "minute": 9,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marko Livaja"
+  },
+  {
+    "minute": 13,
+    "second": 48,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Axel Witsel"
+  },
+  {
+    "minute": 29,
+    "second": 22,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Ivan Peri\u0161i\u0107"
+  },
+  {
+    "minute": 31,
+    "second": 8,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Axel Witsel"
+  },
+  {
+    "minute": 34,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marcelo Brozovi\u0107"
+  },
+  {
+    "minute": 35,
+    "second": 19,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marko Livaja"
+  },
+  {
+    "minute": 38,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Axel Witsel"
+  },
+  {
+    "minute": 41,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marko Livaja"
+  },
+  {
+    "minute": 43,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Luka Modri\u0107"
+  },
+  {
+    "minute": 47,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Leander Dendoncker"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Belgium",
+    "player_out": "Dries Mertens",
+    "player_in": "Romelu Lukaku Menama"
+  },
+  {
+    "minute": 54,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marko Livaja"
+  },
+  {
+    "minute": 58,
+    "second": 5,
+    "event_type": "substitution",
+    "team": "Belgium",
+    "player_out": "Leandro Trossard",
+    "player_in": "Thorgan Hazard"
+  },
+  {
+    "minute": 60,
+    "second": 37,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Romelu Lukaku Menama"
+  },
+  {
+    "minute": 63,
+    "second": 16,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Marko Livaja",
+    "player_in": "Bruno Petkovi\u0107"
+  },
+  {
+    "minute": 63,
+    "second": 42,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Andrej Kramari\u0107",
+    "player_in": "Mario Pa\u0161ali\u0107"
+  },
+  {
+    "minute": 65,
+    "second": 56,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Leander Dendoncker"
+  },
+  {
+    "minute": 67,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Jo\u0161ko Gvardiol"
+  },
+  {
+    "minute": 69,
+    "second": 22,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marcelo Brozovi\u0107"
+  },
+  {
+    "minute": 71,
+    "second": 30,
+    "event_type": "substitution",
+    "team": "Belgium",
+    "player_out": "Yannick Ferreira Carrasco",
+    "player_in": "Jeremy Doku"
+  },
+  {
+    "minute": 71,
+    "second": 37,
+    "event_type": "substitution",
+    "team": "Belgium",
+    "player_out": "Leander Dendoncker",
+    "player_in": "Youri Tielemans"
+  },
+  {
+    "minute": 74,
+    "second": 25,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Youri Tielemans"
+  },
+  {
+    "minute": 83,
+    "second": 49,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Timothy Castagne"
+  },
+  {
+    "minute": 86,
+    "second": 37,
+    "event_type": "substitution",
+    "team": "Belgium",
+    "player_out": "Thomas Meunier",
+    "player_in": "Eden Hazard"
+  },
+  {
+    "minute": 87,
+    "second": 49,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Mario Pa\u0161ali\u0107"
+  },
+  {
+    "minute": 90,
+    "second": 54,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Mateo Kova\u010di\u0107",
+    "player_in": "Lovro Majer"
+  },
+  {
+    "minute": 92,
+    "second": 2,
+    "event_type": "foul",
+    "team": "Belgium",
+    "player": "Youri Tielemans"
+  }
+]

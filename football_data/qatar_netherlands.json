@@ -1,0 +1,285 @@
+[
+  {
+    "minute": 7,
+    "second": 19,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Davy Klaassen"
+  },
+  {
+    "minute": 8,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Daley Blind"
+  },
+  {
+    "minute": 10,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 12,
+    "second": 11,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Memphis Depay"
+  },
+  {
+    "minute": 12,
+    "second": 38,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Abdelkarim Hassan Al Haj Fadlalla"
+  },
+  {
+    "minute": 17,
+    "second": 1,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Memphis Depay"
+  },
+  {
+    "minute": 18,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Homam Alamin Ahmed"
+  },
+  {
+    "minute": 20,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 25,
+    "second": 55,
+    "event_type": "goal",
+    "team": "Netherlands",
+    "player": "Cody Math\u00e8s Gakpo"
+  },
+  {
+    "minute": 31,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 33,
+    "second": 9,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Marten de Roon"
+  },
+  {
+    "minute": 36,
+    "second": 14,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Homam Alamin Ahmed"
+  },
+  {
+    "minute": 38,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Assim Omer Al Haj Madibo"
+  },
+  {
+    "minute": 43,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Abdulaziz Hatem Mohammed Abdullah"
+  },
+  {
+    "minute": 45,
+    "second": 16,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Denzel Dumfries"
+  },
+  {
+    "minute": 48,
+    "second": 55,
+    "event_type": "goal",
+    "team": "Netherlands",
+    "player": "Frenkie de Jong"
+  },
+  {
+    "minute": 51,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Nathan Ak\u00e9"
+  },
+  {
+    "minute": 54,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 56,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Hassan Khalid Al Heidos"
+  },
+  {
+    "minute": 60,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Daley Blind"
+  },
+  {
+    "minute": 61,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Hassan Khalid Al Heidos"
+  },
+  {
+    "minute": 63,
+    "second": 47,
+    "event_type": "substitution",
+    "team": "Qatar",
+    "player_out": "Hassan Khalid Al Heidos",
+    "player_in": "Ali Assadalla Thaimn Qambar"
+  },
+  {
+    "minute": 63,
+    "second": 49,
+    "event_type": "substitution",
+    "team": "Qatar",
+    "player_out": "Assim Omer Al Haj Madibo",
+    "player_in": "Karim Boudiaf"
+  },
+  {
+    "minute": 64,
+    "second": 12,
+    "event_type": "substitution",
+    "team": "Qatar",
+    "player_out": "Almoez Ali Zainalabiddin Abdulla",
+    "player_in": "Mohammed Muntari"
+  },
+  {
+    "minute": 65,
+    "second": 24,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Davy Klaassen",
+    "player_in": "Steven Berghuis"
+  },
+  {
+    "minute": 65,
+    "second": 45,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Memphis Depay",
+    "player_in": "Vincent Janssen"
+  },
+  {
+    "minute": 66,
+    "second": 6,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Vincent Janssen"
+  },
+  {
+    "minute": 67,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Cody Math\u00e8s Gakpo"
+  },
+  {
+    "minute": 72,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Jurri\u00ebn David Norman Timber"
+  },
+  {
+    "minute": 81,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Qatar",
+    "player": "Mohammed Muntari"
+  },
+  {
+    "minute": 82,
+    "second": 6,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Cody Math\u00e8s Gakpo",
+    "player_in": "Wout Weghorst"
+  },
+  {
+    "minute": 82,
+    "second": 10,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Marten de Roon",
+    "player_in": "Teun Koopmeiners"
+  },
+  {
+    "minute": 84,
+    "second": 28,
+    "event_type": "substitution",
+    "team": "Qatar",
+    "player_out": "Abdulaziz Hatem Mohammed Abdullah",
+    "player_in": "Ahmed Alaa Eldin Abdelmotaal"
+  },
+  {
+    "minute": 84,
+    "second": 35,
+    "event_type": "substitution",
+    "team": "Qatar",
+    "player_out": "Ismaeel Mohammad Mohammad",
+    "player_in": "Mosaab Khoder Jibril"
+  },
+  {
+    "minute": 85,
+    "second": 59,
+    "event_type": "substitution",
+    "team": "Netherlands",
+    "player_out": "Frenkie de Jong",
+    "player_in": "Kenneth Taylor"
+  },
+  {
+    "minute": 86,
+    "second": 48,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Wout Weghorst"
+  },
+  {
+    "minute": 88,
+    "second": 44,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Teun Koopmeiners"
+  },
+  {
+    "minute": 89,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Teun Koopmeiners"
+  },
+  {
+    "minute": 93,
+    "second": 9,
+    "event_type": "foul",
+    "team": "Netherlands",
+    "player": "Wout Weghorst"
+  }
+]

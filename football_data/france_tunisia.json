@@ -1,0 +1,241 @@
+[
+  {
+    "minute": 6,
+    "second": 49,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Aur\u00e9lien Djani Tchouam\u00e9ni"
+  },
+  {
+    "minute": 13,
+    "second": 31,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Jordan Veretout"
+  },
+  {
+    "minute": 15,
+    "second": 23,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Eduardo Camavinga"
+  },
+  {
+    "minute": 27,
+    "second": 20,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Wajdi Kechrida"
+  },
+  {
+    "minute": 28,
+    "second": 50,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Youssouf Fofana"
+  },
+  {
+    "minute": 32,
+    "second": 54,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Jordan Veretout"
+  },
+  {
+    "minute": 35,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Mohamed Ali Ben Romdhane"
+  },
+  {
+    "minute": 37,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Wahbi Khazri"
+  },
+  {
+    "minute": 40,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "A\u00efssa Bilal La\u00efdouni"
+  },
+  {
+    "minute": 46,
+    "second": 1,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Ellyes Joris Skhiri"
+  },
+  {
+    "minute": 46,
+    "second": 59,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Yassine Meriah"
+  },
+  {
+    "minute": 53,
+    "second": 49,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Wajdi Kechrida"
+  },
+  {
+    "minute": 57,
+    "second": 20,
+    "event_type": "goal",
+    "team": "Tunisia",
+    "player": "Wahbi Khazri"
+  },
+  {
+    "minute": 59,
+    "second": 4,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Wahbi Khazri",
+    "player_in": "Issam Jebali"
+  },
+  {
+    "minute": 59,
+    "second": 28,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Randal Kolo Muani"
+  },
+  {
+    "minute": 62,
+    "second": 34,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Rapha\u00ebl Varane",
+    "player_in": "William Saliba"
+  },
+  {
+    "minute": 62,
+    "second": 35,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Kingsley Coman",
+    "player_in": "Kylian Mbapp\u00e9 Lottin"
+  },
+  {
+    "minute": 62,
+    "second": 43,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Jordan Veretout",
+    "player_in": "Adrien Rabiot"
+  },
+  {
+    "minute": 65,
+    "second": 34,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Aur\u00e9lien Djani Tchouam\u00e9ni"
+  },
+  {
+    "minute": 69,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Issam Jebali"
+  },
+  {
+    "minute": 71,
+    "second": 23,
+    "event_type": "foul",
+    "team": "France",
+    "player": "Randal Kolo Muani"
+  },
+  {
+    "minute": 72,
+    "second": 16,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Youssouf Fofana",
+    "player_in": "Antoine Griezmann"
+  },
+  {
+    "minute": 73,
+    "second": 52,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Mohamed Ali Ben Romdhane",
+    "player_in": "Ghilane Chalali"
+  },
+  {
+    "minute": 74,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Anis Ben Slimane"
+  },
+  {
+    "minute": 77,
+    "second": 5,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "A\u00efssa Bilal La\u00efdouni"
+  },
+  {
+    "minute": 78,
+    "second": 6,
+    "event_type": "substitution",
+    "team": "France",
+    "player_out": "Matt\u00e9o Guendouzi Oli\u00e9",
+    "player_in": "Ousmane Demb\u00e9l\u00e9"
+  },
+  {
+    "minute": 78,
+    "second": 23,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Ellyes Joris Skhiri"
+  },
+  {
+    "minute": 81,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "A\u00efssa Bilal La\u00efdouni"
+  },
+  {
+    "minute": 82,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Ellyes Joris Skhiri"
+  },
+  {
+    "minute": 82,
+    "second": 56,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Anis Ben Slimane",
+    "player_in": "Ali Abdi"
+  },
+  {
+    "minute": 85,
+    "second": 32,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Issam Jebali"
+  },
+  {
+    "minute": 91,
+    "second": 10,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Ghilane Chalali"
+  },
+  {
+    "minute": 93,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Issam Jebali"
+  }
+]

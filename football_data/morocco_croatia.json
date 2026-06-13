@@ -1,0 +1,276 @@
+[
+  {
+    "minute": 1,
+    "second": 53,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 7,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marcelo Brozovi\u0107"
+  },
+  {
+    "minute": 8,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Hakim Ziyech"
+  },
+  {
+    "minute": 18,
+    "second": 25,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Luka Modri\u0107"
+  },
+  {
+    "minute": 24,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Noussair Mazraoui"
+  },
+  {
+    "minute": 26,
+    "second": 2,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Hakim Ziyech"
+  },
+  {
+    "minute": 28,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marcelo Brozovi\u0107"
+  },
+  {
+    "minute": 29,
+    "second": 1,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Luka Modri\u0107"
+  },
+  {
+    "minute": 35,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Marcelo Brozovi\u0107"
+  },
+  {
+    "minute": 36,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Nikola Vla\u0161i\u0107"
+  },
+  {
+    "minute": 37,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofyan Amrabat"
+  },
+  {
+    "minute": 39,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Luka Modri\u0107"
+  },
+  {
+    "minute": 44,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofiane Boufal"
+  },
+  {
+    "minute": 45,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Achraf Hakimi Mouh"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Nikola Vla\u0161i\u0107",
+    "player_in": "Mario Pa\u0161ali\u0107"
+  },
+  {
+    "minute": 49,
+    "second": 14,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofyan Amrabat"
+  },
+  {
+    "minute": 59,
+    "second": 52,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Noussair Mazraoui",
+    "player_in": "Yahia Attiyat allah"
+  },
+  {
+    "minute": 62,
+    "second": 38,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Luka Modri\u0107"
+  },
+  {
+    "minute": 62,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Luka Modri\u0107"
+  },
+  {
+    "minute": 64,
+    "second": 46,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Sofiane Boufal",
+    "player_in": "Abdessamad Ezzalzouli"
+  },
+  {
+    "minute": 68,
+    "second": 5,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Selim Amallah"
+  },
+  {
+    "minute": 69,
+    "second": 37,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Abdessamad Ezzalzouli"
+  },
+  {
+    "minute": 69,
+    "second": 58,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Andrej Kramari\u0107",
+    "player_in": "Marko Livaja"
+  },
+  {
+    "minute": 74,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Abdessamad Ezzalzouli"
+  },
+  {
+    "minute": 76,
+    "second": 2,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Ivan Peri\u0161i\u0107"
+  },
+  {
+    "minute": 77,
+    "second": 27,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Sofyan Amrabat"
+  },
+  {
+    "minute": 78,
+    "second": 43,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Mateo Kova\u010di\u0107",
+    "player_in": "Lovro Majer"
+  },
+  {
+    "minute": 79,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Selim Amallah"
+  },
+  {
+    "minute": 80,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Jo\u0161ko Gvardiol"
+  },
+  {
+    "minute": 80,
+    "second": 46,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Youssef En-Nesyri",
+    "player_in": "Abderrazak Hamdallah"
+  },
+  {
+    "minute": 81,
+    "second": 13,
+    "event_type": "substitution",
+    "team": "Morocco",
+    "player_out": "Azzedine Ounahi",
+    "player_in": "Abdelhamid Sabiri"
+  },
+  {
+    "minute": 87,
+    "second": 8,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Yahia Attiyat allah"
+  },
+  {
+    "minute": 89,
+    "second": 16,
+    "event_type": "substitution",
+    "team": "Croatia",
+    "player_out": "Ivan Peri\u0161i\u0107",
+    "player_in": "Mislav Or\u0161i\u0107"
+  },
+  {
+    "minute": 89,
+    "second": 37,
+    "event_type": "foul",
+    "team": "Croatia",
+    "player": "Borna Sosa"
+  },
+  {
+    "minute": 92,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Hakim Ziyech"
+  },
+  {
+    "minute": 93,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Selim Amallah"
+  },
+  {
+    "minute": 94,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Abdessamad Ezzalzouli"
+  },
+  {
+    "minute": 95,
+    "second": 10,
+    "event_type": "foul",
+    "team": "Morocco",
+    "player": "Selim Amallah"
+  }
+]

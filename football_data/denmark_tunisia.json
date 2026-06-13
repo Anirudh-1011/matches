@@ -1,0 +1,235 @@
+  [
+  {
+    "minute": 1,
+    "second": 56,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Thomas Delaney"
+  },
+  {
+    "minute": 3,
+    "second": 52,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Christian Dannemann Eriksen"
+  },
+  {
+    "minute": 7,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Joachim Andersen"
+  },
+  {
+    "minute": 15,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Kasper Dolberg"
+  },
+  {
+    "minute": 20,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Ali Abdi"
+  },
+  {
+    "minute": 23,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Rasmus Nissen Kristensen"
+  },
+  {
+    "minute": 29,
+    "second": 45,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Yassine Meriah"
+  },
+  {
+    "minute": 31,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Christian Dannemann Eriksen"
+  },
+  {
+    "minute": 35,
+    "second": 10,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Yassine Meriah"
+  },
+  {
+    "minute": 43,
+    "second": 18,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Kasper Dolberg"
+  },
+  {
+    "minute": 43,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Joachim Andersen"
+  },
+  {
+    "minute": 43,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Issam Jebali"
+  },
+  {
+    "minute": 45,
+    "second": 32,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Thomas Delaney",
+    "player_in": "Mikkel Damsgaard"
+  },
+  {
+    "minute": 47,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Issam Jebali"
+  },
+  {
+    "minute": 48,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Joakim M\u00e6hle"
+  },
+  {
+    "minute": 59,
+    "second": 11,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Joachim Andersen"
+  },
+  {
+    "minute": 63,
+    "second": 59,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Simon Thorup Kj\u00e6r",
+    "player_in": "Mathias Jensen"
+  },
+  {
+    "minute": 64,
+    "second": 28,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Andreas Skov Olsen",
+    "player_in": "Jesper Lindstr\u00f8m"
+  },
+  {
+    "minute": 64,
+    "second": 28,
+    "event_type": "substitution",
+    "team": "Denmark",
+    "player_out": "Kasper Dolberg",
+    "player_in": "Andreas Evald Cornelius"
+  },
+  {
+    "minute": 66,
+    "second": 43,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Anis Ben Slimane",
+    "player_in": "Na\u00efm Sliti"
+  },
+  {
+    "minute": 66,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "A\u00efssa Bilal La\u00efdouni"
+  },
+  {
+    "minute": 77,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Mathias Jensen"
+  },
+  {
+    "minute": 77,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Ellyes Joris Skhiri"
+  },
+  {
+    "minute": 79,
+    "second": 47,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Youssef Msakni",
+    "player_in": "Hannibal Mejbri"
+  },
+  {
+    "minute": 80,
+    "second": 1,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Issam Jebali",
+    "player_in": "Taha Yassine Khenissi"
+  },
+  {
+    "minute": 84,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Taha Yassine Khenissi"
+  },
+  {
+    "minute": 86,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Mohamed Dr\u00e4ger"
+  },
+  {
+    "minute": 87,
+    "second": 17,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "Mohamed Dr\u00e4ger",
+    "player_in": "Wajdi Kechrida"
+  },
+  {
+    "minute": 87,
+    "second": 46,
+    "event_type": "substitution",
+    "team": "Tunisia",
+    "player_out": "A\u00efssa Bilal La\u00efdouni",
+    "player_in": "Ferjani Sassi"
+  },
+  {
+    "minute": 92,
+    "second": 14,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Mathias Jensen"
+  },
+  {
+    "minute": 96,
+    "second": 38,
+    "event_type": "foul",
+    "team": "Tunisia",
+    "player": "Taha Yassine Khenissi"
+  },
+  {
+    "minute": 97,
+    "second": 2,
+    "event_type": "foul",
+    "team": "Denmark",
+    "player": "Mikkel Damsgaard"
+  }
+]

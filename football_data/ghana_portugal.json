@@ -1,0 +1,369 @@
+[
+  {
+    "minute": 1,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Cristiano Ronaldo dos Santos Aveiro"
+  },
+  {
+    "minute": 2,
+    "second": 37,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Abdul Rahman Baba"
+  },
+  {
+    "minute": 10,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Thomas Teye Partey"
+  },
+  {
+    "minute": 14,
+    "second": 29,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "R\u00faben Diogo Da Silva Neves"
+  },
+  {
+    "minute": 19,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Alidu Seidu"
+  },
+  {
+    "minute": 23,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "R\u00faben Diogo Da Silva Neves"
+  },
+  {
+    "minute": 24,
+    "second": 51,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Jo\u00e3o F\u00e9lix Sequeira"
+  },
+  {
+    "minute": 26,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Alexander Djiku"
+  },
+  {
+    "minute": 26,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "I\u00f1aki Williams Arthuer"
+  },
+  {
+    "minute": 29,
+    "second": 3,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Salis Abdul Samed"
+  },
+  {
+    "minute": 30,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Cristiano Ronaldo dos Santos Aveiro"
+  },
+  {
+    "minute": 31,
+    "second": 14,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Daniel Amartey"
+  },
+  {
+    "minute": 31,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Abdul Rahman Baba"
+  },
+  {
+    "minute": 33,
+    "second": 35,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Andr\u00e9 Ayew Pel\u00e9"
+  },
+  {
+    "minute": 37,
+    "second": 38,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Mohamed Salisu"
+  },
+  {
+    "minute": 41,
+    "second": 36,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Jo\u00e3o F\u00e9lix Sequeira"
+  },
+  {
+    "minute": 42,
+    "second": 35,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Mohamed Salisu"
+  },
+  {
+    "minute": 43,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Ot\u00e1vio Edmilson da Silva Monteiro"
+  },
+  {
+    "minute": 44,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Mohammed Kudus"
+  },
+  {
+    "minute": 45,
+    "second": 46,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Jo\u00e3o F\u00e9lix Sequeira"
+  },
+  {
+    "minute": 47,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Ot\u00e1vio Edmilson da Silva Monteiro"
+  },
+  {
+    "minute": 48,
+    "second": 14,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Andr\u00e9 Ayew Pel\u00e9"
+  },
+  {
+    "minute": 50,
+    "second": 35,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Bernardo Mota Veiga de Carvalho e Silva"
+  },
+  {
+    "minute": 51,
+    "second": 6,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Abdul Rahman Baba"
+  },
+  {
+    "minute": 51,
+    "second": 26,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Alidu Seidu"
+  },
+  {
+    "minute": 53,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Ot\u00e1vio Edmilson da Silva Monteiro"
+  },
+  {
+    "minute": 55,
+    "second": 49,
+    "event_type": "substitution",
+    "team": "Portugal",
+    "player_out": "Ot\u00e1vio Edmilson da Silva Monteiro",
+    "player_in": "William Silva de Carvalho"
+  },
+  {
+    "minute": 56,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Alidu Seidu"
+  },
+  {
+    "minute": 60,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "R\u00faben Santos Gato Alves Dias"
+  },
+  {
+    "minute": 61,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Mohamed Salisu"
+  },
+  {
+    "minute": 64,
+    "second": 20,
+    "event_type": "goal",
+    "team": "Portugal",
+    "player": "Cristiano Ronaldo dos Santos Aveiro"
+  },
+  {
+    "minute": 65,
+    "second": 40,
+    "event_type": "substitution",
+    "team": "Ghana",
+    "player_out": "Alidu Seidu",
+    "player_in": "Tariq Lamptey"
+  },
+  {
+    "minute": 69,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Tariq Lamptey"
+  },
+  {
+    "minute": 72,
+    "second": 11,
+    "event_type": "goal",
+    "team": "Ghana",
+    "player": "Andr\u00e9 Ayew Pel\u00e9"
+  },
+  {
+    "minute": 75,
+    "second": 40,
+    "event_type": "substitution",
+    "team": "Ghana",
+    "player_out": "Mohammed Kudus",
+    "player_in": "Osman Bukari"
+  },
+  {
+    "minute": 76,
+    "second": 22,
+    "event_type": "substitution",
+    "team": "Ghana",
+    "player_out": "Andr\u00e9 Ayew Pel\u00e9",
+    "player_in": "Jordan Ayew"
+  },
+  {
+    "minute": 76,
+    "second": 46,
+    "event_type": "substitution",
+    "team": "Portugal",
+    "player_out": "R\u00faben Diogo Da Silva Neves",
+    "player_in": "Rafael Alexandre Concei\u00e7\u00e3o Le\u00e3o"
+  },
+  {
+    "minute": 77,
+    "second": 6,
+    "event_type": "goal",
+    "team": "Portugal",
+    "player": "Jo\u00e3o F\u00e9lix Sequeira"
+  },
+  {
+    "minute": 79,
+    "second": 21,
+    "event_type": "goal",
+    "team": "Portugal",
+    "player": "Rafael Alexandre Concei\u00e7\u00e3o Le\u00e3o"
+  },
+  {
+    "minute": 81,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Rafael Alexandre Concei\u00e7\u00e3o Le\u00e3o"
+  },
+  {
+    "minute": 87,
+    "second": 18,
+    "event_type": "substitution",
+    "team": "Portugal",
+    "player_out": "Cristiano Ronaldo dos Santos Aveiro",
+    "player_in": "Gon\u00e7alo Matias Ramos"
+  },
+  {
+    "minute": 87,
+    "second": 23,
+    "event_type": "substitution",
+    "team": "Portugal",
+    "player_out": "Jo\u00e3o F\u00e9lix Sequeira",
+    "player_in": "Jo\u00e3o M\u00e1rio Naval da Costa Eduardo"
+  },
+  {
+    "minute": 87,
+    "second": 31,
+    "event_type": "substitution",
+    "team": "Portugal",
+    "player_out": "Bernardo Mota Veiga de Carvalho e Silva",
+    "player_in": "Jo\u00e3o Maria Lobo Alves Palhinha Gon\u00e7alves"
+  },
+  {
+    "minute": 88,
+    "second": 28,
+    "event_type": "goal",
+    "team": "Ghana",
+    "player": "Osman Bukari"
+  },
+  {
+    "minute": 89,
+    "second": 30,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Danilo Lu\u00eds H\u00e9lio Pereira"
+  },
+  {
+    "minute": 90,
+    "second": 29,
+    "event_type": "Yellow Card",
+    "team": "Ghana",
+    "player": "I\u00f1aki Williams Arthuer"
+  },
+  {
+    "minute": 91,
+    "second": 43,
+    "event_type": "substitution",
+    "team": "Ghana",
+    "player_out": "Alexander Djiku",
+    "player_in": "Antoine Semenyo"
+  },
+  {
+    "minute": 92,
+    "second": 6,
+    "event_type": "substitution",
+    "team": "Ghana",
+    "player_out": "Salis Abdul Samed",
+    "player_in": "Daniel-Kofi Kyereh"
+  },
+  {
+    "minute": 93,
+    "second": 18,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Osman Bukari"
+  },
+  {
+    "minute": 94,
+    "second": 28,
+    "event_type": "foul",
+    "team": "Portugal",
+    "player": "Bruno Miguel Borges Fernandes"
+  },
+  {
+    "minute": 96,
+    "second": 35,
+    "event_type": "foul",
+    "team": "Ghana",
+    "player": "Daniel Amartey"
+  }
+]

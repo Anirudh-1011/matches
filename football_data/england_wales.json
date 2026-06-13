@@ -1,0 +1,313 @@
+[
+  {
+    "minute": 5,
+    "second": 18,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Jordan Brian Henderson"
+  },
+  {
+    "minute": 6,
+    "second": 31,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Declan Rice"
+  },
+  {
+    "minute": 13,
+    "second": 1,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Neco Williams"
+  },
+  {
+    "minute": 16,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  },
+  {
+    "minute": 20,
+    "second": 15,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Kieffer Roberto Francisco Moore"
+  },
+  {
+    "minute": 21,
+    "second": 0,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Neco Williams"
+  },
+  {
+    "minute": 22,
+    "second": 11,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Ben Davies"
+  },
+  {
+    "minute": 26,
+    "second": 36,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Phil Foden"
+  },
+  {
+    "minute": 27,
+    "second": 54,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Joe Allen"
+  },
+  {
+    "minute": 28,
+    "second": 4,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Jordan Brian Henderson"
+  },
+  {
+    "minute": 28,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Daniel James"
+  },
+  {
+    "minute": 35,
+    "second": 56,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Neco Williams",
+    "player_in": "Connor Roberts"
+  },
+  {
+    "minute": 36,
+    "second": 12,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Harry Maguire"
+  },
+  {
+    "minute": 43,
+    "second": 10,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Aaron Ramsey"
+  },
+  {
+    "minute": 45,
+    "second": 45,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Kyle Walker"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Gareth Frank Bale",
+    "player_in": "Brennan Johnson"
+  },
+  {
+    "minute": 46,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Brennan Johnson"
+  },
+  {
+    "minute": 47,
+    "second": 56,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Joe Rodon"
+  },
+  {
+    "minute": 49,
+    "second": 17,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Marcus Rashford"
+  },
+  {
+    "minute": 50,
+    "second": 53,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Phil Foden"
+  },
+  {
+    "minute": 52,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Aaron Ramsey"
+  },
+  {
+    "minute": 53,
+    "second": 16,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Jordan Brian Henderson"
+  },
+  {
+    "minute": 56,
+    "second": 24,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Brennan Johnson"
+  },
+  {
+    "minute": 56,
+    "second": 50,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Kyle Walker",
+    "player_in": "Trent Alexander-Arnold"
+  },
+  {
+    "minute": 57,
+    "second": 6,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Harry Kane",
+    "player_in": "Callum Wilson"
+  },
+  {
+    "minute": 57,
+    "second": 13,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Declan Rice",
+    "player_in": "Kalvin Phillips"
+  },
+  {
+    "minute": 58,
+    "second": 37,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Ben Davies",
+    "player_in": "Joseff Morrell"
+  },
+  {
+    "minute": 60,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Aaron Ramsey"
+  },
+  {
+    "minute": 64,
+    "second": 50,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Luke Shaw",
+    "player_in": "Kieran Trippier"
+  },
+  {
+    "minute": 67,
+    "second": 40,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Marcus Rashford"
+  },
+  {
+    "minute": 72,
+    "second": 19,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Phil Foden"
+  },
+  {
+    "minute": 75,
+    "second": 1,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Marcus Rashford",
+    "player_in": "Jack Grealish"
+  },
+  {
+    "minute": 75,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Joseff Morrell"
+  },
+  {
+    "minute": 76,
+    "second": 0,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Trent Alexander-Arnold"
+  },
+  {
+    "minute": 76,
+    "second": 15,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Daniel James",
+    "player_in": "Harry Wilson"
+  },
+  {
+    "minute": 78,
+    "second": 29,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Kalvin Phillips"
+  },
+  {
+    "minute": 80,
+    "second": 20,
+    "event_type": "substitution",
+    "team": "Wales",
+    "player_out": "Joe Allen",
+    "player_in": "Rubin Colwill"
+  },
+  {
+    "minute": 82,
+    "second": 1,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Harry Maguire"
+  },
+  {
+    "minute": 86,
+    "second": 54,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  },
+  {
+    "minute": 87,
+    "second": 36,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Ethan Ampadu"
+  },
+  {
+    "minute": 88,
+    "second": 0,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Kieffer Roberto Francisco Moore"
+  },
+  {
+    "minute": 89,
+    "second": 2,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Ethan Ampadu"
+  },
+  {
+    "minute": 91,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Wales",
+    "player": "Chris Mepham"
+  }
+]

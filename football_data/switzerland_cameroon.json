@@ -1,0 +1,249 @@
+[
+  {
+    "minute": 5,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Remo Freuler"
+  },
+  {
+    "minute": 19,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Ricardo Iv\u00e1n Rodr\u00edguez Araya"
+  },
+  {
+    "minute": 20,
+    "second": 23,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Andr\u00e9-Frank Zambo Anguissa"
+  },
+  {
+    "minute": 20,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Nouhou Tolo"
+  },
+  {
+    "minute": 28,
+    "second": 4,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Ngoran Suiru Fai Collins"
+  },
+  {
+    "minute": 30,
+    "second": 51,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Ruben Vargas"
+  },
+  {
+    "minute": 34,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Andr\u00e9-Frank Zambo Anguissa"
+  },
+  {
+    "minute": 35,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Ngoran Suiru Fai Collins"
+  },
+  {
+    "minute": 37,
+    "second": 12,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Djibril Sow"
+  },
+  {
+    "minute": 46,
+    "second": 52,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Djibril Sow"
+  },
+  {
+    "minute": 47,
+    "second": 33,
+    "event_type": "goal",
+    "team": "Switzerland",
+    "player": "Breel-Donald Embolo"
+  },
+  {
+    "minute": 48,
+    "second": 59,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Ricardo Iv\u00e1n Rodr\u00edguez Araya"
+  },
+  {
+    "minute": 50,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Nicolas Alexis Julio N'Koulou Ndoubena"
+  },
+  {
+    "minute": 52,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Ricardo Iv\u00e1n Rodr\u00edguez Araya"
+  },
+  {
+    "minute": 63,
+    "second": 29,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Nico Elvedi"
+  },
+  {
+    "minute": 64,
+    "second": 39,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Remo Freuler"
+  },
+  {
+    "minute": 67,
+    "second": 9,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Ricardo Iv\u00e1n Rodr\u00edguez Araya"
+  },
+  {
+    "minute": 67,
+    "second": 32,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Ruben Vargas"
+  },
+  {
+    "minute": 67,
+    "second": 53,
+    "event_type": "substitution",
+    "team": "Cameroon",
+    "player_out": "Martin Hongla Yma II",
+    "player_in": "Ga\u00ebl Ondoua"
+  },
+  {
+    "minute": 70,
+    "second": 58,
+    "event_type": "substitution",
+    "team": "Switzerland",
+    "player_out": "Djibril Sow",
+    "player_in": "Fabian Frei"
+  },
+  {
+    "minute": 71,
+    "second": 10,
+    "event_type": "substitution",
+    "team": "Switzerland",
+    "player_out": "Xherdan Shaqiri",
+    "player_in": "Noah Okafor"
+  },
+  {
+    "minute": 71,
+    "second": 22,
+    "event_type": "substitution",
+    "team": "Switzerland",
+    "player_out": "Breel-Donald Embolo",
+    "player_in": "Haris Seferovi\u0107"
+  },
+  {
+    "minute": 73,
+    "second": 27,
+    "event_type": "substitution",
+    "team": "Cameroon",
+    "player_out": "Karl Brillant Toko Ekambi",
+    "player_in": "Georges-K\u00e9vin Nkoudou Mbida"
+  },
+  {
+    "minute": 73,
+    "second": 40,
+    "event_type": "substitution",
+    "team": "Cameroon",
+    "player_out": "Jean-Eric Maxim Choupo-Moting",
+    "player_in": "Vincent Pat\u00e9 Aboubakar"
+  },
+  {
+    "minute": 75,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Nouhou Tolo"
+  },
+  {
+    "minute": 77,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Haris Seferovi\u0107"
+  },
+  {
+    "minute": 78,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Fabian Frei"
+  },
+  {
+    "minute": 80,
+    "second": 31,
+    "event_type": "substitution",
+    "team": "Switzerland",
+    "player_out": "Ruben Vargas",
+    "player_in": "Fabian Rieder"
+  },
+  {
+    "minute": 80,
+    "second": 44,
+    "event_type": "substitution",
+    "team": "Cameroon",
+    "player_out": "Bryan Mbeumo",
+    "player_in": "Nicolas Moumi Ngamaleu"
+  },
+  {
+    "minute": 82,
+    "second": 49,
+    "event_type": "foul",
+    "team": "Switzerland",
+    "player": "Manuel Obafemi Akanji"
+  },
+  {
+    "minute": 85,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Nicolas Moumi Ngamaleu"
+  },
+  {
+    "minute": 89,
+    "second": 34,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Ga\u00ebl Ondoua"
+  },
+  {
+    "minute": 89,
+    "second": 53,
+    "event_type": "substitution",
+    "team": "Switzerland",
+    "player_out": "Ricardo Iv\u00e1n Rodr\u00edguez Araya",
+    "player_in": "Eray Ervin C\u00f6mert"
+  },
+  {
+    "minute": 95,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Cameroon",
+    "player": "Georges-K\u00e9vin Nkoudou Mbida"
+  }
+]

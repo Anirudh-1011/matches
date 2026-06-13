@@ -1,0 +1,356 @@
+[
+  {
+    "minute": 6,
+    "second": 41,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Mehdi Taremi"
+  },
+  {
+    "minute": 19,
+    "second": 12,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Alireza Safar Beiranvand",
+    "player_in": "Seyed Hossein Hosseini"
+  },
+  {
+    "minute": 20,
+    "second": 39,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Jude Bellingham"
+  },
+  {
+    "minute": 22,
+    "second": 40,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ahmad Nourollahi"
+  },
+  {
+    "minute": 24,
+    "second": 19,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Alireza Jahanbakhsh"
+  },
+  {
+    "minute": 24,
+    "second": 55,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ali Karimi"
+  },
+  {
+    "minute": 26,
+    "second": 7,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Bukayo Saka"
+  },
+  {
+    "minute": 27,
+    "second": 42,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Seyed Majid Hosseini"
+  },
+  {
+    "minute": 34,
+    "second": 9,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Jude Bellingham"
+  },
+  {
+    "minute": 37,
+    "second": 29,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Roozbeh Cheshmi"
+  },
+  {
+    "minute": 39,
+    "second": 56,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Bukayo Saka"
+  },
+  {
+    "minute": 42,
+    "second": 46,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Bukayo Saka"
+  },
+  {
+    "minute": 45,
+    "second": 9,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Roozbeh Cheshmi"
+  },
+  {
+    "minute": 45,
+    "second": 17,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Raheem Sterling"
+  },
+  {
+    "minute": 46,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ali Karimi"
+  },
+  {
+    "minute": 56,
+    "second": 33,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Morteza Pouraliganji"
+  },
+  {
+    "minute": 57,
+    "second": 13,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ahmad Nourollahi"
+  },
+  {
+    "minute": 58,
+    "second": 31,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Sadegh Moharrami"
+  },
+  {
+    "minute": 58,
+    "second": 57,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Alireza Jahanbakhsh"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Ali Karimi",
+    "player_in": "Saeid Ezatolahi Afagh"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Alireza Jahanbakhsh",
+    "player_in": "Ali Gholizadeh"
+  },
+  {
+    "minute": 45,
+    "second": 0,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Roozbeh Cheshmi",
+    "player_in": "Mohammad Hossein Kanani Zadegan"
+  },
+  {
+    "minute": 45,
+    "second": 49,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Mason Mount"
+  },
+  {
+    "minute": 47,
+    "second": 43,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Morteza Pouraliganji"
+  },
+  {
+    "minute": 47,
+    "second": 47,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Morteza Pouraliganji"
+  },
+  {
+    "minute": 56,
+    "second": 14,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Mason Mount"
+  },
+  {
+    "minute": 58,
+    "second": 17,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Mehdi Taremi"
+  },
+  {
+    "minute": 61,
+    "second": 21,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Milad Mohammadi"
+  },
+  {
+    "minute": 61,
+    "second": 26,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Bukayo Saka"
+  },
+  {
+    "minute": 62,
+    "second": 50,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Milad Mohammadi",
+    "player_in": "Mehdi Torabi"
+  },
+  {
+    "minute": 64,
+    "second": 33,
+    "event_type": "goal",
+    "team": "Iran",
+    "player": "Mehdi Taremi"
+  },
+  {
+    "minute": 70,
+    "second": 27,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Raheem Sterling",
+    "player_in": "Jack Grealish"
+  },
+  {
+    "minute": 70,
+    "second": 27,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Bukayo Saka",
+    "player_in": "Marcus Rashford"
+  },
+  {
+    "minute": 70,
+    "second": 28,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Harry Maguire",
+    "player_in": "Eric Dier"
+  },
+  {
+    "minute": 70,
+    "second": 28,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Mason Mount",
+    "player_in": "Phil Foden"
+  },
+  {
+    "minute": 70,
+    "second": 51,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Marcus Rashford"
+  },
+  {
+    "minute": 73,
+    "second": 5,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Sadegh Moharrami"
+  },
+  {
+    "minute": 73,
+    "second": 58,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ahmad Nourollahi"
+  },
+  {
+    "minute": 75,
+    "second": 10,
+    "event_type": "substitution",
+    "team": "England",
+    "player_out": "Harry Kane",
+    "player_in": "Callum Wilson"
+  },
+  {
+    "minute": 75,
+    "second": 25,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Ehsan Hajsafi"
+  },
+  {
+    "minute": 76,
+    "second": 42,
+    "event_type": "substitution",
+    "team": "Iran",
+    "player_out": "Ahmad Nourollahi",
+    "player_in": "Sardar Azmoun"
+  },
+  {
+    "minute": 83,
+    "second": 51,
+    "event_type": "foul",
+    "team": "England",
+    "player": "John Stones"
+  },
+  {
+    "minute": 89,
+    "second": 1,
+    "event_type": "goal",
+    "team": "England",
+    "player": "Jack Grealish"
+  },
+  {
+    "minute": 93,
+    "second": 51,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Sadegh Moharrami"
+  },
+  {
+    "minute": 96,
+    "second": 7,
+    "event_type": "foul",
+    "team": "Iran",
+    "player": "Morteza Pouraliganji"
+  },
+  {
+    "minute": 96,
+    "second": 39,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Marcus Rashford"
+  },
+  {
+    "minute": 98,
+    "second": 10,
+    "event_type": "foul",
+    "team": "England",
+    "player": "Phil Foden"
+  },
+  {
+    "minute": 99,
+    "second": 1,
+    "event_type": "foul",
+    "team": "England",
+    "player": "John Stones"
+  },
+  {
+    "minute": 102,
+    "second": 30,
+    "event_type": "goal",
+    "team": "Iran",
+    "player": "Mehdi Taremi"
+  }
+]
